@@ -3,78 +3,84 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="LoSanCode: desarrollo de aplicaciones y soluciones digitales.">
+    <meta name="description" content="LoSanCode: aplicaciones sencillas para el día a día.">
     <title>LoSanCode | Desarrollo de aplicaciones</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 
 <body>
 
-    <header>
-        <img class="logo" src="images/logo-losancode.png" alt="Logotipo de LoSanCode">
-        <h1>LoSanCode</h1>
-        <p>Desarrollo de aplicaciones y soluciones digitales</p>
+    <nav class="barra" aria-label="Menú principal">
+        <div class="contenedor">
+            <a class="marca" href="index.html">
+                <img src="images/logo-losancode.png" alt="">
+                <strong>LoSanCode</strong>
+            </a>
+            <div class="menu">
+                <a href="#apps">Aplicaciones</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="contenedor presentacion">
+        <h1>Aplicaciones sencillas para el día a día</h1>
+        <p class="subtitulo">
+            En LoSanCode hacemos aplicaciones útiles y fáciles de usar,
+            pensadas también para quien no se lleva bien con la tecnología.
+        </p>
     </header>
 
-    <main>
+    <main class="contenedor" id="apps">
+        <h2>Nuestras aplicaciones</h2>
 
-        <section>
-            <h2>Sobre nosotros</h2>
-            <p>
-                En LoSanCode desarrollamos aplicaciones y soluciones
-                digitales enfocadas en crear experiencias útiles,
-                intuitivas y pensadas para facilitar el día a día.
-            </p>
-        </section>
-
-        <section>
-            <h2>Nuestras aplicaciones</h2>
-
-            <div class="tarjetas">
-
-                <article class="tarjeta tarjeta-app">
-                    <img src="https://raw.githubusercontent.com/losancode/PrediZone/main/images/logo.png"
-                         alt="Logotipo de PrediZone">
-                    <h3>PrediZone</h3>
-                    <p>
-                        Próximamente encontrarás aquí toda la información
-                        sobre nuestra aplicación PrediZone.
-                    </p>
-                    <a href="https://github.com/losancode/PrediZone">Ver proyecto</a>
-                </article>
-
-                <article class="tarjeta tarjeta-app">
-                    <img src="https://raw.githubusercontent.com/losancode/AutoPresu/main/images/logo.png"
-                         alt="Logotipo de AutoPresu">
+        <ul class="apps">
+            <li class="app-fila">
+                <img src="https://raw.githubusercontent.com/losancode/AutoPresu/main/images/logo.png"
+                     alt="Logotipo de AutoPresu">
+                <div>
                     <h3>AutoPresu</h3>
-                    <p>
-                        Presupuestos profesionales para autónomos desde el móvil,
-                        de forma sencilla y también por voz.
-                    </p>
-                    <a href="autopresu.html">Más información</a>
-                </article>
+                    <p>Presupuestos para autónomos desde el móvil: créalos escribiendo o por voz y envíalos en PDF.</p>
+                </div>
+                <div class="app-enlaces">
+                    <a href="autopresu.html">Ver la app</a>
+                    <a href="privacidad-autopresu.html">Privacidad</a>
+                </div>
+            </li>
 
-            </div>
-        </section>
+            <li class="app-fila">
+                <img src="https://raw.githubusercontent.com/losancode/PrediZone/main/images/logo.png"
+                     alt="Logotipo de PrediZone">
+                <div>
+                    <h3>PrediZone</h3>
+                    <p class="estado">Próximamente.</p>
+                </div>
+                <div class="app-enlaces">
+                    <a href="https://github.com/losancode/PrediZone">Ver proyecto</a>
+                    <a href="privacidad-predizone.html">Privacidad</a>
+                </div>
+            </li>
+        </ul>
+    </main>
 
-        <section>
+    <section class="bloque" id="contacto">
+        <div class="contenedor">
             <h2>Contacto</h2>
-            <p>
+            <p class="texto-corto">
                 ¿Tienes alguna pregunta o propuesta? Escríbenos a
                 <a href="mailto:losancode.soporte@gmail.com">losancode.soporte@gmail.com</a>.
             </p>
-        </section>
-
-        <section>
-            <h2>Privacidad</h2>
-            <p><a href="privacidad-predizone.html">Política de privacidad de PrediZone</a></p>
-            <p><a href="privacidad-autopresu.html">Política de privacidad de AutoPresu</a></p>
-        </section>
-
-    </main>
+        </div>
+    </section>
 
     <footer>
-        © 2026 LoSanCode. Todos los derechos reservados.
+        <div class="contenedor">
+            <span>© 2026 LoSanCode</span>
+            <span><a href="https://github.com/losancode">GitHub</a></span>
+        </div>
     </footer>
 
 </body>
