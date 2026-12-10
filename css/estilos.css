@@ -1,0 +1,130 @@
+/* Estilos comunes de la web de LoSanCode */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #263445;
+    background: #f5f8fa;
+    line-height: 1.6;
+}
+
+header {
+    background: #10243a;
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 40px;
+    margin: 0 0 10px;
+}
+
+header p {
+    color: #c5d6e5;
+    font-size: 18px;
+    margin: 0;
+}
+
+.logo {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 45px;
+}
+
+h2,
+h3 {
+    color: #10243a;
+}
+
+a {
+    color: #078b91;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.06);
+}
+
+.tarjeta-app {
+    text-align: center;
+}
+
+.tarjeta-app img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.boton {
+    display: inline-block;
+    background: #078b91;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.boton:hover {
+    background: #06757a;
+    text-decoration: none;
+}
+
+.capturas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.capturas img {
+    width: 220px;
+    border-radius: 16px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* Páginas de texto largo (políticas) */
+.documento {
+    max-width: 850px;
+    line-height: 1.7;
+}
+
+footer {
+    background: #10243a;
+    color: #c5d6e5;
+    text-align: center;
+    padding: 25px;
+}
+
+footer a {
+    color: #c5d6e5;
+}
