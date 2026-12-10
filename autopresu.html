@@ -5,158 +5,219 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="AutoPresu: crea, envía y organiza presupuestos para autónomos desde el móvil, también por voz.">
     <title>AutoPresu | Presupuestos para autónomos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 
 <body>
 
-    <header>
-        <img class="logo" src="https://raw.githubusercontent.com/losancode/AutoPresu/main/images/logo.png"
-             alt="Logotipo de AutoPresu">
-        <h1>AutoPresu</h1>
-        <p>Tus presupuestos, listos en minutos y desde el móvil</p>
-        <!-- El enlace funcionará cuando la app esté publicada en Google Play -->
-        <a class="boton" href="https://play.google.com/store/apps/details?id=com.losancode.autopresu">
-            Descargar en Google Play
-        </a>
+    <nav class="barra" aria-label="Menú principal">
+        <div class="contenedor">
+            <a class="marca" href="autopresu.html">
+                <img src="https://raw.githubusercontent.com/losancode/AutoPresu/main/images/logo.png" alt="">
+                <strong>AutoPresu</strong>
+            </a>
+            <div class="menu">
+                <a href="#funciones">Funciones</a>
+                <a href="#soporte">Ayuda</a>
+                <a href="privacidad-autopresu.html">Privacidad</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="contenedor portada">
+        <div>
+            <h1>Haz tus presupuestos desde el móvil, también hablando</h1>
+            <p class="subtitulo">
+                Para autónomos que quieren dejar el presupuesto listo en la misma visita:
+                apuntas los trabajos, la app calcula el IVA y el total, y lo envías en PDF
+                por WhatsApp o email.
+            </p>
+            <!-- El enlace funcionará cuando la app esté publicada en Google Play -->
+            <a class="boton" href="https://play.google.com/store/apps/details?id=com.losancode.autopresu">
+                Descargar en Google Play
+            </a>
+            <ul class="ventajas">
+                <li>Gratis</li>
+                <li>Sin cuenta</li>
+                <li>Sin anuncios</li>
+                <li>Tus datos, solo en tu móvil</li>
+            </ul>
+        </div>
+
+        <div class="escena" aria-hidden="true">
+            <div class="hoja">
+                <div class="hoja-cabecera">
+                    <span>Nº 2026-0001</span>
+                    <strong>PRESUPUESTO</strong>
+                </div>
+                <table>
+                    <tr><td>Instalación suelo laminado · 25 m²</td><td>450,00 €</td></tr>
+                    <tr><td>Pintura de paredes y techo · 8 h</td><td>280,00 €</td></tr>
+                    <tr><td>Material (pintura, rodillos, cinta)</td><td>470,00 €</td></tr>
+                    <tr class="resumen"><td>Base imponible</td><td>1.200,00 €</td></tr>
+                    <tr class="resumen"><td>IVA (21 %)</td><td>252,00 €</td></tr>
+                    <tr class="total"><td>Total a cobrar</td><td>1.452,00 €</td></tr>
+                </table>
+                <span class="sello">Aceptado</span>
+            </div>
+            <div class="movil">
+                <img src="https://raw.githubusercontent.com/losancode/AutoPresu/main/images/captura-1.png" alt="">
+            </div>
+        </div>
     </header>
 
-    <main>
-
-        <section>
-            <h2>¿Qué es AutoPresu?</h2>
-            <p>
-                AutoPresu es una aplicación pensada para autónomos que quieren
-                hacer presupuestos de forma rápida y sencilla, sin complicaciones.
-                Puedes crear clientes y presupuestos escribiendo o dictando por voz,
-                generar un PDF con el logo de tu empresa y enviarlo por WhatsApp,
-                email o cualquier otra aplicación.
-            </p>
-            <p>
-                No necesitas crear ninguna cuenta: tus datos se guardan solo en tu móvil.
-            </p>
-        </section>
-
-        <section>
-            <h2>Funciones principales</h2>
-            <div class="tarjetas">
-                <div class="tarjeta">
-                    <h3>Presupuestos</h3>
-                    <p>
-                        Crea, edita y duplica presupuestos. Los totales e IVA se
-                        calculan solos y puedes guardar plantillas para reutilizarlas.
-                    </p>
-                </div>
-                <div class="tarjeta">
-                    <h3>PDF profesional</h3>
-                    <p>
-                        Genera el presupuesto en PDF con el logo y los datos de tu
-                        empresa, y compártelo en un toque.
-                    </p>
-                </div>
-                <div class="tarjeta">
-                    <h3>Clientes</h3>
-                    <p>
-                        Guarda tus clientes, márcalos como favoritos, consulta su
-                        historial o impórtalos desde los contactos de tu móvil.
-                    </p>
-                </div>
-                <div class="tarjeta">
-                    <h3>Uso por voz</h3>
-                    <p>
-                        Dicta clientes, líneas de presupuesto y recordatorios, y
-                        escucha en voz alta el resumen del día y tu agenda.
-                    </p>
-                </div>
-                <div class="tarjeta">
-                    <h3>Agenda</h3>
-                    <p>
-                        Apunta llamadas, visitas y entregas. Al enviar un presupuesto,
-                        la app te ofrece un recordatorio para hacer el seguimiento.
-                    </p>
-                </div>
-                <div class="tarjeta">
-                    <h3>Privacidad y seguridad</h3>
-                    <p>
-                        Acceso protegido con PIN y datos guardados solo en tu móvil.
-                        Puedes exportar una copia de seguridad cuando quieras.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <section>
-            <h2>Capturas de pantalla</h2>
-            <div class="capturas">
-                <img src="https://raw.githubusercontent.com/losancode/AutoPresu/main/images/captura-1.png"
-                     alt="Pantalla de inicio de AutoPresu">
-                <img src="https://raw.githubusercontent.com/losancode/AutoPresu/main/images/captura-2.png"
-                     alt="Creación de un presupuesto">
-                <img src="https://raw.githubusercontent.com/losancode/AutoPresu/main/images/captura-3.png"
-                     alt="Presupuesto en PDF">
-                <img src="https://raw.githubusercontent.com/losancode/AutoPresu/main/images/captura-4.png"
-                     alt="Agenda de recordatorios">
-            </div>
-        </section>
-
-        <section id="soporte">
-            <h2>Soporte y contacto</h2>
-            <p>
-                Si tienes un problema, una duda o una sugerencia, escríbenos a
-                <a href="mailto:losancode.soporte@gmail.com">losancode.soporte@gmail.com</a>.
-                Intentaremos responderte lo antes posible.
-            </p>
-        </section>
-
-        <section>
-            <h2>Preguntas frecuentes</h2>
-
-            <h3>¿Tengo que crear una cuenta?</h3>
-            <p>No. La app funciona sin registro, sin usuario y sin contraseña. Solo te pide un PIN para proteger el acceso.</p>
-
-            <h3>¿Dónde se guardan mis datos?</h3>
-            <p>
-                Solo en tu móvil. AutoPresu no envía tus clientes ni tus presupuestos a
-                ningún servidor.
-            </p>
-
-            <h3>¿Por qué pide acceso a los contactos y al micrófono?</h3>
-            <p>
-                Los contactos solo se usan si eliges importar un cliente desde tu agenda.
-                El micrófono solo se usa cuando pulsas el botón para dictar por voz.
-                Si no das estos permisos, puedes seguir usando la app escribiendo.
-            </p>
-
-            <h3>¿Cómo hago una copia de seguridad?</h3>
-            <p>
-                Entra en <strong>Ajustes → Copia de seguridad → Exportar copia de seguridad</strong>
-                y guarda el archivo donde prefieras (por ejemplo, en tu correo o en tu nube).
-            </p>
-
-            <h3 id="eliminar-datos">¿Cómo borro todos mis datos?</h3>
-            <p>
-                Como los datos están solo en tu móvil, puedes borrarlos tú mismo de dos formas:
-            </p>
-            <ul>
-                <li>Desinstalando la aplicación.</li>
+    <section class="bloque bloque-blanco">
+        <div class="contenedor">
+            <h2>Cómo funciona</h2>
+            <ol class="pasos">
                 <li>
-                    O en los <strong>Ajustes de Android → Aplicaciones → AutoPresu →
-                    Almacenamiento → Borrar datos</strong>.
+                    <h3>Elige o crea el cliente</h3>
+                    <p>Escríbelo, díctalo o impórtalo desde los contactos de tu móvil.</p>
                 </li>
-            </ul>
-            <p>
-                Si tienes activada la copia de seguridad de Android en tu cuenta de Google,
-                también puedes borrar esa copia desde la aplicación Google Drive
-                (apartado Copias de seguridad).
-            </p>
-        </section>
+                <li>
+                    <h3>Añade los trabajos</h3>
+                    <p>Descripción, cantidad, unidad y precio. El IVA y el total se calculan solos.</p>
+                </li>
+                <li>
+                    <h3>Envíalo en PDF</h3>
+                    <p>Con el logo y los datos de tu empresa, por WhatsApp, email o la app que prefieras.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
 
-    </main>
+    <section class="bloque" id="funciones">
+        <div class="contenedor">
+            <h2>Todo lo que necesitas, nada que te complique</h2>
+            <div class="funciones">
+                <div class="funcion">
+                    <h3>Presupuestos y plantillas</h3>
+                    <p>Crea, edita y duplica presupuestos. Guarda como plantilla los trabajos que repites.</p>
+                </div>
+                <div class="funcion">
+                    <h3>Uso por voz</h3>
+                    <p>Dicta clientes, trabajos y recordatorios, y escucha en voz alta el resumen de tu día.</p>
+                </div>
+                <div class="funcion">
+                    <h3>Clientes a mano</h3>
+                    <p>Marca favoritos, consulta el historial de cada cliente y crea su presupuesto en un toque.</p>
+                </div>
+                <div class="funcion">
+                    <h3>Agenda y seguimiento</h3>
+                    <p>Apunta llamadas y visitas. Al enviar un presupuesto, la app te ofrece recordarte que llames.</p>
+                </div>
+                <div class="funcion">
+                    <h3>Estado de cada presupuesto</h3>
+                    <p>Borrador, enviado, aceptado o rechazado, y lo facturado en el mes de un vistazo.</p>
+                </div>
+                <div class="funcion">
+                    <h3>Protegido con PIN</h3>
+                    <p>Solo tú entras en la app, y puedes exportar una copia de seguridad cuando quieras.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bloque bloque-blanco">
+        <div class="contenedor">
+            <h2>Así se ve</h2>
+            <div class="capturas">
+                <figure>
+                    <img src="https://raw.githubusercontent.com/losancode/AutoPresu/main/images/captura-1.png"
+                         alt="Pantalla de inicio con accesos rápidos a clientes y próximas citas">
+                    <figcaption>Inicio</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://raw.githubusercontent.com/losancode/AutoPresu/main/images/captura-2.png"
+                         alt="Formulario para crear un nuevo presupuesto">
+                    <figcaption>Nuevo presupuesto</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://raw.githubusercontent.com/losancode/AutoPresu/main/images/captura-3.png"
+                         alt="Presupuesto generado en PDF">
+                    <figcaption>PDF listo para enviar</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://raw.githubusercontent.com/losancode/AutoPresu/main/images/captura-4.png"
+                         alt="Agenda con recordatorios pendientes">
+                    <figcaption>Agenda</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="bloque" id="soporte">
+        <div class="contenedor">
+            <h2>Ayuda</h2>
+
+            <div class="aviso-contacto">
+                <h3>¿Tienes un problema o una sugerencia?</h3>
+                <p>
+                    Escríbenos a
+                    <a href="mailto:losancode.soporte@gmail.com">losancode.soporte@gmail.com</a>
+                    y te responderemos lo antes posible.
+                </p>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>¿Tengo que crear una cuenta?</summary>
+                    <p>No. La app funciona sin registro, sin usuario y sin contraseña. Solo te pide un PIN para proteger el acceso.</p>
+                </details>
+
+                <details>
+                    <summary>¿Dónde se guardan mis datos?</summary>
+                    <p>Solo en tu móvil. AutoPresu no envía tus clientes ni tus presupuestos a ningún servidor.</p>
+                </details>
+
+                <details>
+                    <summary>¿Por qué pide acceso a los contactos y al micrófono?</summary>
+                    <p>
+                        Los contactos solo se usan si eliges importar un cliente desde tu agenda.
+                        El micrófono solo se usa cuando pulsas el botón para dictar por voz.
+                        Si no das estos permisos, puedes seguir usando la app escribiendo.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>¿Cómo hago una copia de seguridad?</summary>
+                    <p>
+                        Entra en <strong>Ajustes → Copia de seguridad → Exportar copia de seguridad</strong>
+                        y guarda el archivo donde prefieras, por ejemplo en tu correo o en tu nube.
+                    </p>
+                </details>
+
+                <details id="eliminar-datos">
+                    <summary>¿Cómo borro todos mis datos?</summary>
+                    <p>Como los datos están solo en tu móvil, puedes borrarlos tú mismo de dos formas:</p>
+                    <ul>
+                        <li>Desinstalando la aplicación.</li>
+                        <li>
+                            O en <strong>Ajustes de Android → Aplicaciones → AutoPresu →
+                            Almacenamiento → Borrar datos</strong>.
+                        </li>
+                    </ul>
+                    <p>
+                        Si tienes activada la copia de seguridad de Android en tu cuenta de Google,
+                        también puedes borrar esa copia desde la aplicación Google Drive,
+                        en el apartado Copias de seguridad.
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
 
     <footer>
-        © 2026 LoSanCode ·
-        <a href="privacidad-autopresu.html">Política de privacidad</a> ·
-        <a href="index.html">Inicio</a>
+        <div class="contenedor">
+            <span>© 2026 LoSanCode</span>
+            <span>
+                <a href="privacidad-autopresu.html">Política de privacidad</a>
+                <a href="index.html">Otras apps de LoSanCode</a>
+            </span>
+        </div>
     </footer>
 
 </body>
